@@ -1,0 +1,7 @@
+This project includes portions of code derived from cloudflare-rs.
+https://github.com/cloudflare/cloudflare-rs
+
+cloudflare-rs is licensed under the BSD 3-Clause License as declared in its Cargo.toml.
+Those portions are used in accordance with that license.
+
+The remainder of this project is licensed under the MIT License.

@@ -17,7 +17,7 @@ impl From<&Environment> for url::Url {
     fn from(environment: &Environment) -> Self {
         match environment {
             Environment::Production => {
-                url::Url::parse("https://api.formlabs.com/developer/v1/").unwrap()
+                url::Url::parse("https://api.formlabs.com/").unwrap()
             }
             Environment::Custom(url) => url::Url::parse(url.as_str()).unwrap(),
         }

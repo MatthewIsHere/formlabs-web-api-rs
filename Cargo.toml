@@ -4,6 +4,11 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 
+authors = ["Matthew Lyon <matthew@lyon.systems>"]
+description = "A fully featured Formlabs Developer Web API Client"
+repository = "https://github.com/matthewishere/formlabs-web-api-rs.git"
+homepage = "https://github.com/matthewishere/formlabs-web-api-rs.git"
+
 [dependencies]
 anyhow = "1.0.100"
 arc-swap = "1.8.0"
